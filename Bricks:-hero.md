@@ -1,6 +1,8 @@
 The hero brick has the following options:
 - `:image` (required)
 - `:image_alt` (required)
+- `:layer_color` (optional)
+  - Possible layer colors are: primary, secondary, tertiary, white, black
 - `:title_tag` (optional)
   - Defaults to `:h1` if not passed.
 - `:title` (optional)
@@ -12,6 +14,7 @@ Usage example:
 ```ruby
 <%= partial("bricks/hero/hero", :locals => { :image => "/images/example1.jpg",
                                              :image_alt => "Example1",
+                                             :layer_color => "black",
                                              :title => current_page.data.title,
                                              :title_tag => :h2,
                                              :text => current_page.data.description,
