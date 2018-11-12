@@ -1,8 +1,8 @@
 The hero brick has the following options:
 - `:image` (required)
 - `:image_alt` (required)
-- `:layer_color` (optional)
-  - Possible layer colors are: primary, secondary, tertiary, white, black
+- `:color_overlay` (optional)
+  - Possible overlay colors are: primary, secondary, tertiary, white, black
 - `:title_tag` (optional)
   - Defaults to `:h1` if not passed.
 - `:title` (optional)
