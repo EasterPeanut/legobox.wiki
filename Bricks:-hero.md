@@ -15,13 +15,13 @@ The hero brick has the following options:
 
 Usage example:
 ```ruby
-<%= partial("bricks/hero/hero", :locals => { :image => "/images/example1.jpg",
-                                             :image_alt => "Example1",
-                                             :variant => "full",
-                                             :color_overlay => "black",
-                                             :title => current_page.data.title,
-                                             :title_tag => :h2,
-                                             :text => current_page.data.description,
-                                             :button_link => "/images/example1.jpg",
-                                             :button_text => "Contact us" }) %>
+<%= partial("bricks/hero/hero", locals: { image: "/images/example1.jpg",
+                                          image_alt: "Example1",
+                                          variant: "full",
+                                          color_overlay: "black",
+                                          title: current_page.data.title,
+                                          title_tag: :h2,
+                                          text: current_page.data.description,
+                                          button_link: "/images/example1.jpg",
+                                          button_text: "Contact us" }) %>
 ```
