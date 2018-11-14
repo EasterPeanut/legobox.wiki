@@ -7,7 +7,7 @@ The button brick has the following options:
 
 Usage example:
 ```ruby
-<%= partial("bricks/button/button", :locals => { :to => button_link,
-                                                 :text => button_text,
-                                                 :variant => "primary ghost large" }) %>
+<%= partial("bricks/button/button", locals: { to: button_link,
+                                              text: button_text,
+                                              variant: "primary ghost large" }) %>
 ```
