@@ -5,7 +5,7 @@ The hero brick has the following options:
   - Translates to the hero's class.
   - Possible hero variants are: `narrow`, `wide`, `full`
 - `:color_overlay` (optional)
-  - Possible overlay colors are: `primary`, `secondary`, `tertiary`, `white`, `black`
+  - Possible overlay colors are: `primary`, `secondary`, `tertiary`, `white`, `black`, `gradient`
 - `:title_tag` (optional)
   - Defaults to `:h1` if not passed.
 - `:title` (optional)
